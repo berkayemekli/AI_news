@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T15:01:07.935620+00:00",
+  "generated_at": "2026-11-29T15:01:53.956867+00:00",
   "headlines": [
     {
       "source": "The Robot Report",
@@ -11,7 +11,7 @@
       "categories": [
         "robotics"
       ],
-      "score": 17,
+      "score": 16,
       "why_it_matters": "Robotik gercek dunyaya indiginde verimlilik, uretim yapisi ve is gucu dengesi degisir. Bu sinyal özellikle robot, robotics ekseninde öne çıkıyor.",
       "matched_keywords": [
         "robot",
@@ -22,35 +22,35 @@
   "political_items": [
     {
       "source": "BBC World",
-      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-      "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
+      "title": "Spaniards vote in general election with PM Sanchez in tight race",
+      "link": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
+      "summary": "The prime minister called a snap election after MPs rejected planned changes to the country's housing laws.",
       "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
-      "published_at": "Sat, 28 Nov 2026 10:34:58 GMT"
+      "published_at": "Sun, 29 Nov 2026 08:04:28 GMT"
     },
     {
       "source": "BBC World",
-      "title": "Spanish PM and rivals rally supporters in final pitch for votes",
-      "link": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
-      "summary": "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\".",
+      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+      "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+      "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
       "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
-      "published_at": "Fri, 27 Nov 2026 21:55:53 GMT"
+      "published_at": "Sat, 28 Nov 2026 23:14:55 GMT"
     },
     {
       "source": "BBC World",
-      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-      "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-      "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
+      "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+      "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+      "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
       "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
-      "published_at": "Sat, 28 Nov 2026 11:35:34 GMT"
+      "published_at": "Sun, 29 Nov 2026 02:17:31 GMT"
     },
     {
       "source": "BBC World",
-      "title": "Eight killed in Peruvian military helicopter crash",
-      "link": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
-      "summary": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking.",
+      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+      "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+      "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
       "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
-      "published_at": "Sat, 28 Nov 2026 04:19:16 GMT"
+      "published_at": "Sat, 28 Nov 2026 16:53:20 GMT"
     }
   ],
   "market_items": [],
@@ -65,7 +65,7 @@
     },
     "robotics": {
       "count": 1,
-      "avg_score": 17.0
+      "avg_score": 16.0
     },
     "financial_system": {
       "count": 0,
@@ -79,7 +79,7 @@
     {
       "topic": "robotics",
       "label": "Robotik",
-      "score": 36,
+      "score": 34,
       "best_source": "The Robot Report",
       "best_url": "https://www.therobotreport.com/",
       "backup_source": "Bloomberg Technology",
@@ -92,7 +92,7 @@
     {
       "topic": "robotics",
       "label": "Robotik",
-      "score": 36,
+      "score": 34,
       "best_source": "The Robot Report",
       "best_url": "https://www.therobotreport.com/",
       "backup_source": "Bloomberg Technology",
