@@ -1,85 +1,182 @@
 {
-  "generated_at": "2026-11-29T15:01:53.956867+00:00",
+  "generated_at": "2026-11-30T18:20:49.278238+00:00",
   "headlines": [
     {
+      "source": "Quartz",
+      "title": "Nvidia is overhauling AI chip export controls ahead of Jensen Huang's congressional testimony",
+      "link": "https://qz.com/nvidia-export-controls-compliance-huang-congress-testimony-113026",
+      "published_at": "Mon, 30 Nov 2026 17:20:28 GMT",
+      "summary": "The AI chipmaker is adding a chief compliance officer and requiring a tracking tool for neocloud providers outside the U.S.",
+      "summary_tr": "Bu haber, Nvidia ve yapay zeka cipleri tarafinda altyapi yarisinin hiz kesmeden devam ettigini gosteriyor.",
+      "categories": [
+        "financial_system",
+        "macro",
+        "technology"
+      ],
+      "score": 23,
+      "why_it_matters": "YZ altyapi yarisi sermaye akislarini, cip talebini ve platform kazananlarini belirler. Bu sinyal özellikle ai, chip ekseninde öne çıkıyor.",
+      "matched_keywords": [
+        "ai",
+        "chip",
+        "nvidia",
+        "u.s."
+      ]
+    },
+    {
+      "source": "Quartz",
+      "title": "GoodRx users have until Dec. 29 to claim from $32 million privacy settlement",
+      "link": "https://qz.com/goodrx-privacy-settlement-claim-deadline-113026",
+      "published_at": "Mon, 30 Nov 2026 15:20:23 GMT",
+      "summary": "Anyone in the U.S. who used a GoodRx website, app or service before April 20, 2024 may be eligible for a payment",
+      "summary_tr": "Bu haber, odeme ve finans altyapisinda oyuncular arasindaki rekabetin yeniden sekillendigini gosteriyor.",
+      "categories": [
+        "financial_system",
+        "macro",
+        "technology"
+      ],
+      "score": 21,
+      "why_it_matters": "Odeme ve finans altyapisindaki degisim yeni kazananlari ve islem akisini yeniden kurar. Bu sinyal özellikle ai, payment ekseninde öne çıkıyor.",
+      "matched_keywords": [
+        "ai",
+        "payment",
+        "settlement",
+        "u.s."
+      ]
+    },
+    {
       "source": "The Robot Report",
-      "title": "GXO doubling down on robotics in 2027",
-      "link": "https://www.therobotreport.com/gxo-doubling-down-on-robotics-in-2027/",
-      "published_at": "Fri, 27 Nov 2026 13:56:43 +0000",
-      "summary": "GXO didn't disclose which providers it would increase deployments with, but let's take a look at the existing technologies in its portfolio.",
+      "title": "Can robots help America build nuclear reactors faster?",
+      "link": "https://www.therobotreport.com/can-robots-help-america-build-nuclear-reactors-faster/",
+      "published_at": "Mon, 30 Nov 2026 17:35:20 +0000",
+      "summary": "The U.S. is struggling to build nuclear reactors as quickly as China, but Everstar believes robotics could help close the gap.",
       "summary_tr": "Bu haber, robotik uygulamalarin laboratuvar asamasindan cikip gercek operasyonlara daha fazla girdigini gosteriyor.",
       "categories": [
         "robotics"
       ],
-      "score": 16,
+      "score": 19,
       "why_it_matters": "Robotik gercek dunyaya indiginde verimlilik, uretim yapisi ve is gucu dengesi degisir. Bu sinyal özellikle robot, robotics ekseninde öne çıkıyor.",
       "matched_keywords": [
         "robot",
         "robotics"
       ]
+    },
+    {
+      "source": "Quartz",
+      "title": "Stocks rise Monday after the Dow's biggest weekly gain since October 2022",
+      "link": "https://qz.com/stocks-rise-dow-weekly-gain-nasdaq-nvidia-113026",
+      "published_at": "Mon, 30 Nov 2026 14:50:21 GMT",
+      "summary": "The Nasdaq Composite gained 0.7% and the S&P 500 rose 0.5% as chip and AI stocks climbed while Nvidia stock fell 2%",
+      "summary_tr": "Bu haber, Nvidia ve yapay zeka cipleri tarafinda altyapi yarisinin hiz kesmeden devam ettigini gosteriyor.",
+      "categories": [
+        "financial_system",
+        "macro",
+        "technology"
+      ],
+      "score": 19,
+      "why_it_matters": "YZ altyapi yarisi sermaye akislarini, cip talebini ve platform kazananlarini belirler. Bu sinyal özellikle ai, chip ekseninde öne çıkıyor.",
+      "matched_keywords": [
+        "ai",
+        "chip",
+        "nvidia"
+      ]
     }
   ],
   "political_items": [
     {
-      "source": "BBC World",
-      "title": "Spaniards vote in general election with PM Sanchez in tight race",
-      "link": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
-      "summary": "The prime minister called a snap election after MPs rejected planned changes to the country's housing laws.",
+      "source": "Quartz",
+      "title": "Jensen Huang faces Congress as Nvidia hosts 'Woodstock for AI'",
+      "link": "https://qz.com/jensen-huang-congress-hearings-nvidia-gtc-china-chips-113026",
+      "summary": "The Nvidia CEO has a closed-door House session on Tuesday and public Senate hearing on Thursday as executives fill his GTC keynote slot",
       "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
-      "published_at": "Sun, 29 Nov 2026 08:04:28 GMT"
+      "published_at": "Mon, 30 Nov 2026 17:20:37 GMT"
+    },
+    {
+      "source": "Quartz",
+      "title": "Nvidia is overhauling AI chip export controls ahead of Jensen Huang's congressional testimony",
+      "link": "https://qz.com/nvidia-export-controls-compliance-huang-congress-testimony-113026",
+      "summary": "The AI chipmaker is adding a chief compliance officer and requiring a tracking tool for neocloud providers outside the U.S.",
+      "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
+      "published_at": "Mon, 30 Nov 2026 17:20:28 GMT"
+    },
+    {
+      "source": "Quartz",
+      "title": "U.S. trade regulator ordered Samsung Galaxy S25 import ban over camera patent",
+      "link": "https://qz.com/samsung-galaxy-s25-import-ban-camera-patent-113026",
+      "summary": "The order is under Presidential review, during which the commission requires no bond on covered Samsung imports",
+      "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
+      "published_at": "Mon, 30 Nov 2026 15:30:19 GMT"
     },
     {
       "source": "BBC World",
-      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-      "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-      "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
+      "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+      "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+      "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
       "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
-      "published_at": "Sat, 28 Nov 2026 23:14:55 GMT"
-    },
-    {
-      "source": "BBC World",
-      "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
-      "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
-      "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
-      "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
-      "published_at": "Sun, 29 Nov 2026 02:17:31 GMT"
-    },
-    {
-      "source": "BBC World",
-      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-      "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-      "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
-      "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
-      "published_at": "Sat, 28 Nov 2026 16:53:20 GMT"
+      "published_at": "Mon, 30 Nov 2026 15:46:43 GMT"
     }
   ],
   "market_items": [],
   "trend_snapshot": {
     "macro": {
-      "count": 0,
-      "avg_score": 0.0
+      "count": 3,
+      "avg_score": 21.0
     },
     "technology": {
-      "count": 0,
-      "avg_score": 0.0
+      "count": 3,
+      "avg_score": 21.0
     },
     "robotics": {
       "count": 1,
-      "avg_score": 16.0
+      "avg_score": 19.0
     },
     "financial_system": {
-      "count": 0,
-      "avg_score": 0.0
+      "count": 4,
+      "avg_score": 20.2
     }
   },
   "trend_signals": [
-    "Belirgin kategori ivmesi yok; haber akışı dengeli."
+    "Makro ivmesi artıyor (0 -> 3).",
+    "Teknoloji ivmesi artıyor (0 -> 3).",
+    "Finansal Sistem ivmesi artıyor (0 -> 4)."
   ],
   "topic_router": [
     {
+      "topic": "nvidia",
+      "label": "Nvidia",
+      "score": 88,
+      "best_source": "Bloomberg Technology",
+      "best_url": "https://www.bloomberg.com/series/bloomberg-technology",
+      "backup_source": "Stratechery",
+      "backup_url": "https://stratechery.com/about/",
+      "reason": "Nvidia, AI capex, çipler ve veri merkezi yarışı gibi konularda en hızlı ve en piyasa duyarlı akışlardan biri.",
+      "mode": "Önce hızlı haber akışını oku, sonra stratejik anlamlandırma için ikinci kaynağa geç."
+    },
+    {
+      "topic": "payments",
+      "label": "Ödemeler / Visa",
+      "score": 79,
+      "best_source": "Payments Dive",
+      "best_url": "https://www.paymentsdive.com/",
+      "backup_source": "Reuters Business",
+      "backup_url": "https://www.reuters.com/business/",
+      "reason": "Visa, Mastercard, fintek altyapısı, API ekonomisi ve ödeme ağları tarafında daha odaklı akış verir.",
+      "mode": "Spesifik ödeme trendini odaklı yayında gör, daha sonra makro yansımayı business akışta kontrol et."
+    },
+    {
+      "topic": "ai_models",
+      "label": "YZ Modelleri",
+      "score": 66,
+      "best_source": "The Information",
+      "best_url": "https://www.theinformation.com/about/",
+      "backup_source": "Semafor Tech",
+      "backup_url": "https://www.semafor.com/vertical/tech",
+      "reason": "Model savaşı, şirket içi hamleler, ürün stratejisi ve yatırım akışlarını erken okumak için çok güçlü.",
+      "mode": "İlk önce oyuncular ne yapıyor diye bak, sonra piyasa etkisini ikinci kaynakta teyit et."
+    },
+    {
       "topic": "robotics",
       "label": "Robotik",
-      "score": 34,
+      "score": 40,
       "best_source": "The Robot Report",
       "best_url": "https://www.therobotreport.com/",
       "backup_source": "Bloomberg Technology",
@@ -90,20 +187,9 @@
   ],
   "today_stack": [
     {
-      "topic": "robotics",
-      "label": "Robotik",
-      "score": 34,
-      "best_source": "The Robot Report",
-      "best_url": "https://www.therobotreport.com/",
-      "backup_source": "Bloomberg Technology",
-      "backup_url": "https://www.bloomberg.com/series/bloomberg-technology",
-      "reason": "Robotik şirketleri, depo otomasyonu, humanoid gelişmeler ve sanayi kullanımlarını daha odaklı verir.",
-      "mode": "Niş bir alan olduğu için önce uzman yayına git, büyük piyasa etkisi varsa sonra geniş teknoloji kaynağına bak."
-    },
-    {
       "topic": "nvidia",
       "label": "Nvidia",
-      "score": 0,
+      "score": 88,
       "best_source": "Bloomberg Technology",
       "best_url": "https://www.bloomberg.com/series/bloomberg-technology",
       "backup_source": "Stratechery",
@@ -112,15 +198,26 @@
       "mode": "Önce hızlı haber akışını oku, sonra stratejik anlamlandırma için ikinci kaynağa geç."
     },
     {
-      "topic": "geopolitics",
-      "label": "Jeopolitik",
-      "score": 0,
-      "best_source": "Reuters World",
-      "best_url": "https://www.reuters.com/world/",
-      "backup_source": "Foreign Affairs",
-      "backup_url": "https://www.foreignaffairs.com/",
-      "reason": "Jeopolitik olaylar, devlet kararları, savunma ve ticaret gerilimlerinde temiz ve hızlı temel akış sunar.",
-      "mode": "Önce olay akışını Reuters'tan al, daha sonra yapısal anlamlandırma için derin kaynağa geç."
+      "topic": "payments",
+      "label": "Ödemeler / Visa",
+      "score": 79,
+      "best_source": "Payments Dive",
+      "best_url": "https://www.paymentsdive.com/",
+      "backup_source": "Reuters Business",
+      "backup_url": "https://www.reuters.com/business/",
+      "reason": "Visa, Mastercard, fintek altyapısı, API ekonomisi ve ödeme ağları tarafında daha odaklı akış verir.",
+      "mode": "Spesifik ödeme trendini odaklı yayında gör, daha sonra makro yansımayı business akışta kontrol et."
+    },
+    {
+      "topic": "ai_models",
+      "label": "YZ Modelleri",
+      "score": 66,
+      "best_source": "The Information",
+      "best_url": "https://www.theinformation.com/about/",
+      "backup_source": "Semafor Tech",
+      "backup_url": "https://www.semafor.com/vertical/tech",
+      "reason": "Model savaşı, şirket içi hamleler, ürün stratejisi ve yatırım akışlarını erken okumak için çok güçlü.",
+      "mode": "İlk önce oyuncular ne yapıyor diye bak, sonra piyasa etkisini ikinci kaynakta teyit et."
     }
   ],
   "errors": [
