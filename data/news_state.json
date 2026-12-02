@@ -1,46 +1,39 @@
 {
-  "generated_at": "2026-11-30T18:20:49.278238+00:00",
+  "generated_at": "2026-12-02T01:10:33.910651+00:00",
   "headlines": [
     {
-      "source": "Quartz",
-      "title": "Nvidia is overhauling AI chip export controls ahead of Jensen Huang's congressional testimony",
-      "link": "https://qz.com/nvidia-export-controls-compliance-huang-congress-testimony-113026",
-      "published_at": "Mon, 30 Nov 2026 17:20:28 GMT",
-      "summary": "The AI chipmaker is adding a chief compliance officer and requiring a tracking tool for neocloud providers outside the U.S.",
-      "summary_tr": "Bu haber, Nvidia ve yapay zeka cipleri tarafinda altyapi yarisinin hiz kesmeden devam ettigini gosteriyor.",
+      "source": "The Robot Report",
+      "title": "Top 10 robotics stories of November 2026",
+      "link": "https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/",
+      "published_at": "Tue, 01 Dec 2026 19:59:21 +0000",
+      "summary": "This month, acquisitions, large public offerings, a new humanoid developments grabbed our readers attention.",
+      "summary_tr": "Bu haber, insansi robotlarin depo ve lojistik tarafinda gercek saha kullanimina gectigini gosteriyor.",
       "categories": [
-        "financial_system",
-        "macro",
-        "technology"
+        "robotics"
       ],
-      "score": 23,
-      "why_it_matters": "YZ altyapi yarisi sermaye akislarini, cip talebini ve platform kazananlarini belirler. Bu sinyal özellikle ai, chip ekseninde öne çıkıyor.",
+      "score": 25,
+      "why_it_matters": "Robotik gercek dunyaya indiginde verimlilik, uretim yapisi ve is gucu dengesi degisir. Bu sinyal özellikle humanoid, robot ekseninde öne çıkıyor.",
       "matched_keywords": [
-        "ai",
-        "chip",
-        "nvidia",
-        "u.s."
+        "humanoid",
+        "robot",
+        "robotics"
       ]
     },
     {
-      "source": "Quartz",
-      "title": "GoodRx users have until Dec. 29 to claim from $32 million privacy settlement",
-      "link": "https://qz.com/goodrx-privacy-settlement-claim-deadline-113026",
-      "published_at": "Mon, 30 Nov 2026 15:20:23 GMT",
-      "summary": "Anyone in the U.S. who used a GoodRx website, app or service before April 20, 2024 may be eligible for a payment",
-      "summary_tr": "Bu haber, odeme ve finans altyapisinda oyuncular arasindaki rekabetin yeniden sekillendigini gosteriyor.",
+      "source": "The Robot Report",
+      "title": "How Generative Bionics built a humanoid robot in six months",
+      "link": "https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months/",
+      "published_at": "Tue, 01 Dec 2026 05:34:29 +0000",
+      "summary": "Generative Bionics is building humanoid robots that combine human biomechanics, physical AI, and industrial speed.",
+      "summary_tr": "Bu haber, insansi robotlarin depo ve lojistik tarafinda gercek saha kullanimina gectigini gosteriyor.",
       "categories": [
-        "financial_system",
-        "macro",
-        "technology"
+        "robotics"
       ],
-      "score": 21,
-      "why_it_matters": "Odeme ve finans altyapisindaki degisim yeni kazananlari ve islem akisini yeniden kurar. Bu sinyal özellikle ai, payment ekseninde öne çıkıyor.",
+      "score": 18,
+      "why_it_matters": "Robotik gercek dunyaya indiginde verimlilik, uretim yapisi ve is gucu dengesi degisir. Bu sinyal özellikle humanoid, robot ekseninde öne çıkıyor.",
       "matched_keywords": [
-        "ai",
-        "payment",
-        "settlement",
-        "u.s."
+        "humanoid",
+        "robot"
       ]
     },
     {
@@ -53,7 +46,7 @@
       "categories": [
         "robotics"
       ],
-      "score": 19,
+      "score": 17,
       "why_it_matters": "Robotik gercek dunyaya indiginde verimlilik, uretim yapisi ve is gucu dengesi degisir. Bu sinyal özellikle robot, robotics ekseninde öne çıkıyor.",
       "matched_keywords": [
         "robot",
@@ -61,163 +54,161 @@
       ]
     },
     {
-      "source": "Quartz",
-      "title": "Stocks rise Monday after the Dow's biggest weekly gain since October 2022",
-      "link": "https://qz.com/stocks-rise-dow-weekly-gain-nasdaq-nvidia-113026",
-      "published_at": "Mon, 30 Nov 2026 14:50:21 GMT",
-      "summary": "The Nasdaq Composite gained 0.7% and the S&P 500 rose 0.5% as chip and AI stocks climbed while Nvidia stock fell 2%",
-      "summary_tr": "Bu haber, Nvidia ve yapay zeka cipleri tarafinda altyapi yarisinin hiz kesmeden devam ettigini gosteriyor.",
+      "source": "The Robot Report",
+      "title": "China imposes export controls on robotics",
+      "link": "https://www.therobotreport.com/china-imposes-export-controls-on-robotics/",
+      "published_at": "Mon, 30 Nov 2026 21:04:29 +0000",
+      "summary": "China's new export controls on certain robots, components, software, and enabling technologies could disrupt global supply chains and complicate international robotics relations.",
+      "summary_tr": "Bu haber, robotik uygulamalarin laboratuvar asamasindan cikip gercek operasyonlara daha fazla girdigini gosteriyor.",
       "categories": [
-        "financial_system",
-        "macro",
-        "technology"
+        "robotics"
       ],
-      "score": 19,
-      "why_it_matters": "YZ altyapi yarisi sermaye akislarini, cip talebini ve platform kazananlarini belirler. Bu sinyal özellikle ai, chip ekseninde öne çıkıyor.",
+      "score": 17,
+      "why_it_matters": "Robotik gercek dunyaya indiginde verimlilik, uretim yapisi ve is gucu dengesi degisir. Bu sinyal özellikle robot, robotics ekseninde öne çıkıyor.",
       "matched_keywords": [
-        "ai",
-        "chip",
-        "nvidia"
+        "robot",
+        "robotics"
       ]
     }
   ],
   "political_items": [
     {
       "source": "Quartz",
-      "title": "Jensen Huang faces Congress as Nvidia hosts 'Woodstock for AI'",
-      "link": "https://qz.com/jensen-huang-congress-hearings-nvidia-gtc-china-chips-113026",
-      "summary": "The Nvidia CEO has a closed-door House session on Tuesday and public Senate hearing on Thursday as executives fill his GTC keynote slot",
+      "title": "Trump's immigration crackdown is hurting the economy, report says",
+      "link": "https://qz.com/trump-immigration-crackdown-economy-population-report-120126",
+      "summary": "AEI and Brookings estimate lower immigration will trim 2026 GDP growth by 0.16 to 0.21 percentage point and could shrink the population",
       "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
-      "published_at": "Mon, 30 Nov 2026 17:20:37 GMT"
-    },
-    {
-      "source": "Quartz",
-      "title": "Nvidia is overhauling AI chip export controls ahead of Jensen Huang's congressional testimony",
-      "link": "https://qz.com/nvidia-export-controls-compliance-huang-congress-testimony-113026",
-      "summary": "The AI chipmaker is adding a chief compliance officer and requiring a tracking tool for neocloud providers outside the U.S.",
-      "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
-      "published_at": "Mon, 30 Nov 2026 17:20:28 GMT"
-    },
-    {
-      "source": "Quartz",
-      "title": "U.S. trade regulator ordered Samsung Galaxy S25 import ban over camera patent",
-      "link": "https://qz.com/samsung-galaxy-s25-import-ban-camera-patent-113026",
-      "summary": "The order is under Presidential review, during which the commission requires no bond on covered Samsung imports",
-      "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
-      "published_at": "Mon, 30 Nov 2026 15:30:19 GMT"
+      "published_at": "Tue, 01 Dec 2026 21:10:32 GMT"
     },
     {
       "source": "BBC World",
-      "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
-      "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
-      "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
+      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+      "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
       "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
-      "published_at": "Mon, 30 Nov 2026 15:46:43 GMT"
+      "published_at": "Tue, 01 Dec 2026 21:10:26 GMT"
+    },
+    {
+      "source": "BBC World",
+      "title": "Spain's vote-winner vows to govern but not cling to power at all costs",
+      "link": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss",
+      "summary": "The conservatives won Sunday's elections but cannot form a majority without the support of anti-immigration party Vox.",
+      "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
+      "published_at": "Tue, 01 Dec 2026 15:36:57 GMT"
+    },
+    {
+      "source": "BBC World",
+      "title": "Ex-president Duterte defence dismiss death squad accusations as 'folklore'",
+      "link": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Defence lawyers for the former Philippine president question the existence of a death squad in the city where he was once mayor.",
+      "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
+      "published_at": "Tue, 01 Dec 2026 14:11:21 GMT"
     }
   ],
   "market_items": [],
   "trend_snapshot": {
     "macro": {
-      "count": 3,
-      "avg_score": 21.0
+      "count": 0,
+      "avg_score": 0.0
     },
     "technology": {
-      "count": 3,
-      "avg_score": 21.0
+      "count": 0,
+      "avg_score": 0.0
     },
     "robotics": {
-      "count": 1,
-      "avg_score": 19.0
+      "count": 5,
+      "avg_score": 18.8
     },
     "financial_system": {
-      "count": 4,
-      "avg_score": 20.2
+      "count": 0,
+      "avg_score": 0.0
     }
   },
   "trend_signals": [
-    "Makro ivmesi artıyor (0 -> 3).",
-    "Teknoloji ivmesi artıyor (0 -> 3).",
-    "Finansal Sistem ivmesi artıyor (0 -> 4)."
+    "Makro akışı yavaşladı (3 -> 0).",
+    "Teknoloji akışı yavaşladı (3 -> 0).",
+    "Robotik ivmesi artıyor (1 -> 5).",
+    "Finansal Sistem akışı yavaşladı (4 -> 0)."
   ],
   "topic_router": [
     {
-      "topic": "nvidia",
-      "label": "Nvidia",
-      "score": 88,
-      "best_source": "Bloomberg Technology",
-      "best_url": "https://www.bloomberg.com/series/bloomberg-technology",
-      "backup_source": "Stratechery",
-      "backup_url": "https://stratechery.com/about/",
-      "reason": "Nvidia, AI capex, çipler ve veri merkezi yarışı gibi konularda en hızlı ve en piyasa duyarlı akışlardan biri.",
-      "mode": "Önce hızlı haber akışını oku, sonra stratejik anlamlandırma için ikinci kaynağa geç."
-    },
-    {
-      "topic": "payments",
-      "label": "Ödemeler / Visa",
-      "score": 79,
-      "best_source": "Payments Dive",
-      "best_url": "https://www.paymentsdive.com/",
-      "backup_source": "Reuters Business",
-      "backup_url": "https://www.reuters.com/business/",
-      "reason": "Visa, Mastercard, fintek altyapısı, API ekonomisi ve ödeme ağları tarafında daha odaklı akış verir.",
-      "mode": "Spesifik ödeme trendini odaklı yayında gör, daha sonra makro yansımayı business akışta kontrol et."
-    },
-    {
-      "topic": "ai_models",
-      "label": "YZ Modelleri",
-      "score": 66,
-      "best_source": "The Information",
-      "best_url": "https://www.theinformation.com/about/",
-      "backup_source": "Semafor Tech",
-      "backup_url": "https://www.semafor.com/vertical/tech",
-      "reason": "Model savaşı, şirket içi hamleler, ürün stratejisi ve yatırım akışlarını erken okumak için çok güçlü.",
-      "mode": "İlk önce oyuncular ne yapıyor diye bak, sonra piyasa etkisini ikinci kaynakta teyit et."
-    },
-    {
       "topic": "robotics",
       "label": "Robotik",
-      "score": 40,
+      "score": 224,
       "best_source": "The Robot Report",
       "best_url": "https://www.therobotreport.com/",
       "backup_source": "Bloomberg Technology",
       "backup_url": "https://www.bloomberg.com/series/bloomberg-technology",
       "reason": "Robotik şirketleri, depo otomasyonu, humanoid gelişmeler ve sanayi kullanımlarını daha odaklı verir.",
       "mode": "Niş bir alan olduğu için önce uzman yayına git, büyük piyasa etkisi varsa sonra geniş teknoloji kaynağına bak."
-    }
-  ],
-  "today_stack": [
-    {
-      "topic": "nvidia",
-      "label": "Nvidia",
-      "score": 88,
-      "best_source": "Bloomberg Technology",
-      "best_url": "https://www.bloomberg.com/series/bloomberg-technology",
-      "backup_source": "Stratechery",
-      "backup_url": "https://stratechery.com/about/",
-      "reason": "Nvidia, AI capex, çipler ve veri merkezi yarışı gibi konularda en hızlı ve en piyasa duyarlı akışlardan biri.",
-      "mode": "Önce hızlı haber akışını oku, sonra stratejik anlamlandırma için ikinci kaynağa geç."
-    },
-    {
-      "topic": "payments",
-      "label": "Ödemeler / Visa",
-      "score": 79,
-      "best_source": "Payments Dive",
-      "best_url": "https://www.paymentsdive.com/",
-      "backup_source": "Reuters Business",
-      "backup_url": "https://www.reuters.com/business/",
-      "reason": "Visa, Mastercard, fintek altyapısı, API ekonomisi ve ödeme ağları tarafında daha odaklı akış verir.",
-      "mode": "Spesifik ödeme trendini odaklı yayında gör, daha sonra makro yansımayı business akışta kontrol et."
     },
     {
       "topic": "ai_models",
       "label": "YZ Modelleri",
-      "score": 66,
+      "score": 55,
       "best_source": "The Information",
       "best_url": "https://www.theinformation.com/about/",
       "backup_source": "Semafor Tech",
       "backup_url": "https://www.semafor.com/vertical/tech",
       "reason": "Model savaşı, şirket içi hamleler, ürün stratejisi ve yatırım akışlarını erken okumak için çok güçlü.",
       "mode": "İlk önce oyuncular ne yapıyor diye bak, sonra piyasa etkisini ikinci kaynakta teyit et."
+    },
+    {
+      "topic": "geopolitics",
+      "label": "Jeopolitik",
+      "score": 54,
+      "best_source": "Reuters World",
+      "best_url": "https://www.reuters.com/world/",
+      "backup_source": "Foreign Affairs",
+      "backup_url": "https://www.foreignaffairs.com/",
+      "reason": "Jeopolitik olaylar, devlet kararları, savunma ve ticaret gerilimlerinde temiz ve hızlı temel akış sunar.",
+      "mode": "Önce olay akışını Reuters'tan al, daha sonra yapısal anlamlandırma için derin kaynağa geç."
+    },
+    {
+      "topic": "nvidia",
+      "label": "Nvidia",
+      "score": 18,
+      "best_source": "Bloomberg Technology",
+      "best_url": "https://www.bloomberg.com/series/bloomberg-technology",
+      "backup_source": "Stratechery",
+      "backup_url": "https://stratechery.com/about/",
+      "reason": "Nvidia, AI capex, çipler ve veri merkezi yarışı gibi konularda en hızlı ve en piyasa duyarlı akışlardan biri.",
+      "mode": "Önce hızlı haber akışını oku, sonra stratejik anlamlandırma için ikinci kaynağa geç."
+    }
+  ],
+  "today_stack": [
+    {
+      "topic": "robotics",
+      "label": "Robotik",
+      "score": 224,
+      "best_source": "The Robot Report",
+      "best_url": "https://www.therobotreport.com/",
+      "backup_source": "Bloomberg Technology",
+      "backup_url": "https://www.bloomberg.com/series/bloomberg-technology",
+      "reason": "Robotik şirketleri, depo otomasyonu, humanoid gelişmeler ve sanayi kullanımlarını daha odaklı verir.",
+      "mode": "Niş bir alan olduğu için önce uzman yayına git, büyük piyasa etkisi varsa sonra geniş teknoloji kaynağına bak."
+    },
+    {
+      "topic": "ai_models",
+      "label": "YZ Modelleri",
+      "score": 55,
+      "best_source": "The Information",
+      "best_url": "https://www.theinformation.com/about/",
+      "backup_source": "Semafor Tech",
+      "backup_url": "https://www.semafor.com/vertical/tech",
+      "reason": "Model savaşı, şirket içi hamleler, ürün stratejisi ve yatırım akışlarını erken okumak için çok güçlü.",
+      "mode": "İlk önce oyuncular ne yapıyor diye bak, sonra piyasa etkisini ikinci kaynakta teyit et."
+    },
+    {
+      "topic": "geopolitics",
+      "label": "Jeopolitik",
+      "score": 54,
+      "best_source": "Reuters World",
+      "best_url": "https://www.reuters.com/world/",
+      "backup_source": "Foreign Affairs",
+      "backup_url": "https://www.foreignaffairs.com/",
+      "reason": "Jeopolitik olaylar, devlet kararları, savunma ve ticaret gerilimlerinde temiz ve hızlı temel akış sunar.",
+      "mode": "Önce olay akışını Reuters'tan al, daha sonra yapısal anlamlandırma için derin kaynağa geç."
     }
   ],
   "errors": [
