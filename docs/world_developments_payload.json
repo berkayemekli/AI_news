@@ -1,24 +1,6 @@
 {
-  "generated_at": "2026-12-06T15:13:55.323506+00:00",
+  "generated_at": "2026-12-07T18:26:31.099956+00:00",
   "headlines": [
-    {
-      "source": "The Robot Report",
-      "title": "U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections",
-      "link": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/",
-      "published_at": "Thu, 03 Dec 2026 22:58:50 +0000",
-      "summary": "Agility's Digit humanoid will be handling detailed, hands-on work to complement Asylon Robotics’ existing platforms.",
-      "summary_tr": "Bu haber, insansi robotlarin depo ve lojistik tarafinda gercek saha kullanimina gectigini gosteriyor.",
-      "categories": [
-        "robotics"
-      ],
-      "score": 22,
-      "why_it_matters": "Robotik gercek dunyaya indiginde verimlilik, uretim yapisi ve is gucu dengesi degisir. Bu sinyal özellikle humanoid, robot ekseninde öne çıkıyor.",
-      "matched_keywords": [
-        "humanoid",
-        "robot",
-        "robotics"
-      ]
-    },
     {
       "source": "The Robot Report",
       "title": "Put the right intelligence in the right place",
@@ -29,7 +11,7 @@
       "categories": [
         "robotics"
       ],
-      "score": 17,
+      "score": 16,
       "why_it_matters": "Robotik gercek dunyaya indiginde verimlilik, uretim yapisi ve is gucu dengesi degisir. Bu sinyal özellikle robot, robotics ekseninde öne çıkıyor.",
       "matched_keywords": [
         "robot",
@@ -39,36 +21,36 @@
   ],
   "political_items": [
     {
-      "source": "BBC World",
-      "title": "Hamas military chief killed in overnight Gaza strike",
-      "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-      "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+      "source": "Quartz",
+      "title": "Trump administration is scaling back its proposed federal worker NDA",
+      "link": "https://qz.com/trump-federal-worker-nda-scaled-back-opm-120726",
+      "summary": "The revised OPM form drops broad bans on sharing internal information and a five-year post-employment restriction",
       "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
-      "published_at": "Sun, 06 Dec 2026 12:17:02 GMT"
+      "published_at": "Mon, 07 Dec 2026 18:00:32 GMT"
+    },
+    {
+      "source": "Quartz",
+      "title": "SpaceX could start distributing stock to children's Trump Accounts within about a week",
+      "link": "https://qz.com/spacex-stock-trump-accounts-distribution-musk-120726",
+      "summary": "Elon Musk urged parents to claim accounts as Brad Gerstner said 3 million were claimed over the past seven days",
+      "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
+      "published_at": "Mon, 07 Dec 2026 17:00:18 GMT"
+    },
+    {
+      "source": "Quartz",
+      "title": "OpenAI is telling employees to prioritize revenue over user growth before IPO",
+      "link": "https://qz.com/openai-revenue-priority-user-growth-ipo-memo-120726",
+      "summary": "A memo from President Greg Brockman says revenue will replace weekly active users as OpenAI's key metric",
+      "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
+      "published_at": "Mon, 07 Dec 2026 16:40:24 GMT"
     },
     {
       "source": "BBC World",
-      "title": "US military executes Fort Hood attacker by firing squad",
-      "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+      "link": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
+      "summary": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
       "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
-      "published_at": "Sat, 05 Dec 2026 21:48:29 GMT"
-    },
-    {
-      "source": "BBC World",
-      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-      "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
-      "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
-      "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
-      "published_at": "Sat, 05 Dec 2026 10:04:08 GMT"
-    },
-    {
-      "source": "BBC World",
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-      "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
-      "published_at": "Sat, 05 Dec 2026 19:04:15 GMT"
+      "published_at": "Mon, 07 Dec 2026 13:10:26 GMT"
     }
   ],
   "market_items": [],
@@ -82,8 +64,8 @@
       "avg_score": 0.0
     },
     "robotics": {
-      "count": 2,
-      "avg_score": 19.5
+      "count": 1,
+      "avg_score": 16.0
     },
     "financial_system": {
       "count": 0,
@@ -97,7 +79,7 @@
     {
       "topic": "robotics",
       "label": "Robotik",
-      "score": 105,
+      "score": 34,
       "best_source": "The Robot Report",
       "best_url": "https://www.therobotreport.com/",
       "backup_source": "Bloomberg Technology",
@@ -108,7 +90,7 @@
     {
       "topic": "ai_models",
       "label": "YZ Modelleri",
-      "score": 41,
+      "score": 17,
       "best_source": "The Information",
       "best_url": "https://www.theinformation.com/about/",
       "backup_source": "Semafor Tech",
@@ -121,7 +103,7 @@
     {
       "topic": "robotics",
       "label": "Robotik",
-      "score": 105,
+      "score": 34,
       "best_source": "The Robot Report",
       "best_url": "https://www.therobotreport.com/",
       "backup_source": "Bloomberg Technology",
@@ -132,7 +114,7 @@
     {
       "topic": "ai_models",
       "label": "YZ Modelleri",
-      "score": 41,
+      "score": 17,
       "best_source": "The Information",
       "best_url": "https://www.theinformation.com/about/",
       "backup_source": "Semafor Tech",
