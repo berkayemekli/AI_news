@@ -1,56 +1,73 @@
 {
-  "generated_at": "2026-12-07T18:26:31.099956+00:00",
+  "generated_at": "2026-12-08T17:39:14.637408+00:00",
   "headlines": [
     {
       "source": "The Robot Report",
-      "title": "Put the right intelligence in the right place",
-      "link": "https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/",
-      "published_at": "Fri, 04 Dec 2026 23:33:53 +0000",
-      "summary": "This week's guest, Nagesh Puppala, is GM of Physical AI & Robotics at Intel Corporation, where he leads strategy and execution.",
+      "title": "AMD acquires robotics simulation developer Robotec.ai",
+      "link": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/",
+      "published_at": "Mon, 07 Dec 2026 22:08:42 +0000",
+      "summary": "The deal comes three weeks after AMD bought Fei-Fei Li’s World Labs for about $8.2 billion.",
+      "summary_tr": "Bu haber, robotik uygulamalarin laboratuvar asamasindan cikip gercek operasyonlara daha fazla girdigini gosteriyor.",
+      "categories": [
+        "robotics"
+      ],
+      "score": 20,
+      "why_it_matters": "Robotik gercek dunyaya indiginde verimlilik, uretim yapisi ve is gucu dengesi degisir. Bu sinyal özellikle robot, robotics ekseninde öne çıkıyor.",
+      "matched_keywords": [
+        "robot",
+        "robotics"
+      ]
+    },
+    {
+      "source": "The Robot Report",
+      "title": "Inside Motional’s road to driverless robotaxis with Uber",
+      "link": "https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/",
+      "published_at": "Mon, 07 Dec 2026 18:53:47 +0000",
+      "summary": "Motional CEO Laura Major explains why the company paused commercial deployments, reworked its autonomous driving software, and returned to the Strip without safety drivers.",
       "summary_tr": "Bu haber, robotik uygulamalarin laboratuvar asamasindan cikip gercek operasyonlara daha fazla girdigini gosteriyor.",
       "categories": [
         "robotics"
       ],
       "score": 16,
-      "why_it_matters": "Robotik gercek dunyaya indiginde verimlilik, uretim yapisi ve is gucu dengesi degisir. Bu sinyal özellikle robot, robotics ekseninde öne çıkıyor.",
+      "why_it_matters": "Robotik gercek dunyaya indiginde verimlilik, uretim yapisi ve is gucu dengesi degisir. Bu sinyal özellikle autonomous, robot ekseninde öne çıkıyor.",
       "matched_keywords": [
-        "robot",
-        "robotics"
+        "autonomous",
+        "robot"
       ]
     }
   ],
   "political_items": [
     {
       "source": "Quartz",
-      "title": "Trump administration is scaling back its proposed federal worker NDA",
-      "link": "https://qz.com/trump-federal-worker-nda-scaled-back-opm-120726",
-      "summary": "The revised OPM form drops broad bans on sharing internal information and a five-year post-employment restriction",
+      "title": "4 countries whose populations began shrinking before the U.S.",
+      "link": "https://qz.com/countries-population-shrinking-before-us",
+      "summary": "China, South Korea, Japan and Russia saw their populations fall first, each for different reasons, from falling births to high death rates",
       "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
-      "published_at": "Mon, 07 Dec 2026 18:00:32 GMT"
+      "published_at": "Tue, 08 Dec 2026 16:30:56 GMT"
     },
     {
       "source": "Quartz",
-      "title": "SpaceX could start distributing stock to children's Trump Accounts within about a week",
-      "link": "https://qz.com/spacex-stock-trump-accounts-distribution-musk-120726",
-      "summary": "Elon Musk urged parents to claim accounts as Brad Gerstner said 3 million were claimed over the past seven days",
+      "title": "Alexandria Ocasio-Cortez will run for Schumer's Senate seat in 2028; her path so far",
+      "link": "https://qz.com/alexandria-ocasio-cortezfrom-waitress-to-senate",
+      "summary": "Ocasio-Cortez's career includes a 2018 primary upset of Joe Crowley, the Green New Deal, the Squad and a choice between the Senate and president",
       "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
-      "published_at": "Mon, 07 Dec 2026 17:00:18 GMT"
+      "published_at": "Tue, 08 Dec 2026 16:22:19 GMT"
     },
     {
       "source": "Quartz",
-      "title": "OpenAI is telling employees to prioritize revenue over user growth before IPO",
-      "link": "https://qz.com/openai-revenue-priority-user-growth-ipo-memo-120726",
-      "summary": "A memo from President Greg Brockman says revenue will replace weekly active users as OpenAI's key metric",
+      "title": "How Jensen Huang went from affair reports to an SEC trust correction, in a timeline",
+      "link": "https://qz.com/how-jensen-huang-went-from-affair-reports-to-an-sec-trust-correction-in-a-timeline",
+      "summary": "Nvidia's CEO resigned, returned 11 days later and faced Congress, a delayed 10-Q and a Justice Department comment in 5 weeks",
       "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
-      "published_at": "Mon, 07 Dec 2026 16:40:24 GMT"
+      "published_at": "Tue, 08 Dec 2026 15:51:56 GMT"
     },
     {
       "source": "BBC World",
-      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
-      "link": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
-      "summary": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
       "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
-      "published_at": "Mon, 07 Dec 2026 13:10:26 GMT"
+      "published_at": "Tue, 08 Dec 2026 16:51:37 GMT"
     }
   ],
   "market_items": [],
@@ -64,8 +81,8 @@
       "avg_score": 0.0
     },
     "robotics": {
-      "count": 1,
-      "avg_score": 16.0
+      "count": 2,
+      "avg_score": 18.0
     },
     "financial_system": {
       "count": 0,
@@ -79,7 +96,7 @@
     {
       "topic": "robotics",
       "label": "Robotik",
-      "score": 34,
+      "score": 76,
       "best_source": "The Robot Report",
       "best_url": "https://www.therobotreport.com/",
       "backup_source": "Bloomberg Technology",
@@ -90,20 +107,31 @@
     {
       "topic": "ai_models",
       "label": "YZ Modelleri",
-      "score": 17,
+      "score": 38,
       "best_source": "The Information",
       "best_url": "https://www.theinformation.com/about/",
       "backup_source": "Semafor Tech",
       "backup_url": "https://www.semafor.com/vertical/tech",
       "reason": "Model savaşı, şirket içi hamleler, ürün stratejisi ve yatırım akışlarını erken okumak için çok güçlü.",
       "mode": "İlk önce oyuncular ne yapıyor diye bak, sonra piyasa etkisini ikinci kaynakta teyit et."
+    },
+    {
+      "topic": "geopolitics",
+      "label": "Jeopolitik",
+      "score": 17,
+      "best_source": "Reuters World",
+      "best_url": "https://www.reuters.com/world/",
+      "backup_source": "Foreign Affairs",
+      "backup_url": "https://www.foreignaffairs.com/",
+      "reason": "Jeopolitik olaylar, devlet kararları, savunma ve ticaret gerilimlerinde temiz ve hızlı temel akış sunar.",
+      "mode": "Önce olay akışını Reuters'tan al, daha sonra yapısal anlamlandırma için derin kaynağa geç."
     }
   ],
   "today_stack": [
     {
       "topic": "robotics",
       "label": "Robotik",
-      "score": 34,
+      "score": 76,
       "best_source": "The Robot Report",
       "best_url": "https://www.therobotreport.com/",
       "backup_source": "Bloomberg Technology",
@@ -114,7 +142,7 @@
     {
       "topic": "ai_models",
       "label": "YZ Modelleri",
-      "score": 17,
+      "score": 38,
       "best_source": "The Information",
       "best_url": "https://www.theinformation.com/about/",
       "backup_source": "Semafor Tech",
@@ -123,15 +151,15 @@
       "mode": "İlk önce oyuncular ne yapıyor diye bak, sonra piyasa etkisini ikinci kaynakta teyit et."
     },
     {
-      "topic": "nvidia",
-      "label": "Nvidia",
-      "score": 0,
-      "best_source": "Bloomberg Technology",
-      "best_url": "https://www.bloomberg.com/series/bloomberg-technology",
-      "backup_source": "Stratechery",
-      "backup_url": "https://stratechery.com/about/",
-      "reason": "Nvidia, AI capex, çipler ve veri merkezi yarışı gibi konularda en hızlı ve en piyasa duyarlı akışlardan biri.",
-      "mode": "Önce hızlı haber akışını oku, sonra stratejik anlamlandırma için ikinci kaynağa geç."
+      "topic": "geopolitics",
+      "label": "Jeopolitik",
+      "score": 17,
+      "best_source": "Reuters World",
+      "best_url": "https://www.reuters.com/world/",
+      "backup_source": "Foreign Affairs",
+      "backup_url": "https://www.foreignaffairs.com/",
+      "reason": "Jeopolitik olaylar, devlet kararları, savunma ve ticaret gerilimlerinde temiz ve hızlı temel akış sunar.",
+      "mode": "Önce olay akışını Reuters'tan al, daha sonra yapısal anlamlandırma için derin kaynağa geç."
     }
   ],
   "errors": [
