@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T22:51:28.287542+00:00",
+  "generated_at": "2026-12-12T21:32:21.996764+00:00",
   "headlines": [
     {
       "source": "The Robot Report",
-      "title": "How Hai Robotics doubled its contracted robots in three months",
-      "link": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/",
-      "published_at": "Thu, 10 Dec 2026 23:49:12 +0000",
-      "summary": "HaiPick Climb is a simplified ASRS that uses tall, mobile robots which navigate narrow aisles to pick bins up to 12 meters high (39.4 ft).",
+      "title": "The hidden data problem holding back physical AI",
+      "link": "https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/",
+      "published_at": "Fri, 11 Dec 2026 22:37:08 +0000",
+      "summary": "Robotics is drowning in data. Now, the infrastructure powering physical AI must evolve before the industry can scale.",
       "summary_tr": "Bu haber, robotik uygulamalarin laboratuvar asamasindan cikip gercek operasyonlara daha fazla girdigini gosteriyor.",
       "categories": [
         "robotics"
@@ -37,10 +37,10 @@
     },
     {
       "source": "The Robot Report",
-      "title": "Teradyne Robotics sues China’s Dobot over cobot patents",
-      "link": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
-      "published_at": "Thu, 10 Dec 2026 16:27:27 +0000",
-      "summary": "The lawsuit names Shenzhen Dobot and its German subsidiary, Dobot Europe, as well as distributors Diatom, LW Learningwellsw, and Dobotnu.",
+      "title": "How Hai Robotics doubled its contracted robots in three months",
+      "link": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/",
+      "published_at": "Thu, 10 Dec 2026 23:49:12 +0000",
+      "summary": "HaiPick Climb is a simplified ASRS that uses tall, mobile robots which navigate narrow aisles to pick bins up to 12 meters high (39.4 ft).",
       "summary_tr": "Bu haber, robotik uygulamalarin laboratuvar asamasindan cikip gercek operasyonlara daha fazla girdigini gosteriyor.",
       "categories": [
         "robotics"
@@ -54,46 +54,46 @@
     },
     {
       "source": "The Robot Report",
-      "title": "ARLOG turns AutoStore ports into 24/7 automated picking stations",
-      "link": "https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/",
-      "published_at": "Wed, 09 Dec 2026 23:29:14 +0000",
-      "summary": "ARLOG launched an AI-vision robotic piece-picking system that turns AutoStore ports into continuous automated stations for varied warehouse goods.",
-      "summary_tr": "Bu haber, insansi robotlarin depo ve lojistik tarafinda gercek saha kullanimina gectigini gosteriyor.",
+      "title": "Teradyne Robotics sues China’s Dobot over cobot patents",
+      "link": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
+      "published_at": "Thu, 10 Dec 2026 16:27:27 +0000",
+      "summary": "The lawsuit names Shenzhen Dobot and its German subsidiary, Dobot Europe, as well as distributors Diatom, LW Learningwellsw, and Dobotnu.",
+      "summary_tr": "Bu haber, robotik uygulamalarin laboratuvar asamasindan cikip gercek operasyonlara daha fazla girdigini gosteriyor.",
       "categories": [
         "robotics"
       ],
       "score": 16,
-      "why_it_matters": "Robotik gercek dunyaya indiginde verimlilik, uretim yapisi ve is gucu dengesi degisir. Bu sinyal özellikle robot, warehouse ekseninde öne çıkıyor.",
+      "why_it_matters": "Robotik gercek dunyaya indiginde verimlilik, uretim yapisi ve is gucu dengesi degisir. Bu sinyal özellikle robot, robotics ekseninde öne çıkıyor.",
       "matched_keywords": [
         "robot",
-        "warehouse"
+        "robotics"
       ]
     }
   ],
   "political_items": [
     {
-      "source": "Quartz",
-      "title": "Matt Patricia's coaching career through his Ohio State exit",
-      "link": "https://qz.com/matt-patricia-coaching-career-through-his-ohio-state-exit",
-      "summary": "Matt Patricia's path covers early assistant jobs, six years as Patriots defensive coordinator, a Lions head coaching stint and Ohio State",
+      "source": "BBC World",
+      "title": "Belgium's prime minister resigns after failed budget negotiations",
+      "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+      "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
       "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
-      "published_at": "Fri, 11 Dec 2026 21:31:21 GMT"
-    },
-    {
-      "source": "Quartz",
-      "title": "A Fed governor says he read Trump's email pushing rate cuts — and deleted it",
-      "link": "https://qz.com/waller-trump-email-rate-cuts-deleted-fed-121126",
-      "summary": "Governor Christopher Waller said the message echoed White House public comments, two days after the Fed raised rates a quarter point",
-      "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
-      "published_at": "Fri, 11 Dec 2026 21:00:23 GMT"
+      "published_at": "Sat, 12 Dec 2026 19:03:04 GMT"
     },
     {
       "source": "BBC World",
-      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-      "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-      "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
       "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
-      "published_at": "Fri, 11 Dec 2026 22:21:56 GMT"
+      "published_at": "Sat, 12 Dec 2026 12:44:39 GMT"
+    },
+    {
+      "source": "BBC World",
+      "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+      "link": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+      "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
+      "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
+      "published_at": "Sat, 12 Dec 2026 13:56:31 GMT"
     },
     {
       "source": "BBC World",
@@ -101,7 +101,7 @@
       "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
       "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
       "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
-      "published_at": "Fri, 11 Dec 2026 22:08:16 GMT"
+      "published_at": "Sat, 12 Dec 2026 06:02:14 GMT"
     }
   ],
   "market_items": [],
@@ -115,8 +115,8 @@
       "avg_score": 0.0
     },
     "robotics": {
-      "count": 6,
-      "avg_score": 16.5
+      "count": 5,
+      "avg_score": 16.6
     },
     "financial_system": {
       "count": 0,
@@ -124,16 +124,13 @@
     }
   },
   "trend_signals": [
-    "Makro akışı yavaşladı (2 -> 0).",
-    "Teknoloji akışı yavaşladı (2 -> 0).",
-    "Robotik ivmesi artıyor (4 -> 6).",
-    "Finansal Sistem akışı yavaşladı (2 -> 0)."
+    "Belirgin kategori ivmesi yok; haber akışı dengeli."
   ],
   "topic_router": [
     {
       "topic": "robotics",
       "label": "Robotik",
-      "score": 194,
+      "score": 176,
       "best_source": "The Robot Report",
       "best_url": "https://www.therobotreport.com/",
       "backup_source": "Bloomberg Technology",
@@ -155,7 +152,7 @@
     {
       "topic": "geopolitics",
       "label": "Jeopolitik",
-      "score": 35,
+      "score": 33,
       "best_source": "Reuters World",
       "best_url": "https://www.reuters.com/world/",
       "backup_source": "Foreign Affairs",
@@ -168,7 +165,7 @@
     {
       "topic": "robotics",
       "label": "Robotik",
-      "score": 194,
+      "score": 176,
       "best_source": "The Robot Report",
       "best_url": "https://www.therobotreport.com/",
       "backup_source": "Bloomberg Technology",
@@ -190,7 +187,7 @@
     {
       "topic": "geopolitics",
       "label": "Jeopolitik",
-      "score": 35,
+      "score": 33,
       "best_source": "Reuters World",
       "best_url": "https://www.reuters.com/world/",
       "backup_source": "Foreign Affairs",

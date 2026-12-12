@@ -1,14 +1,14 @@
 # Dunya Gelismeleri Botu
 
-Uretim zamani: 2026-12-11T22:51:28.287542+00:00
+Uretim zamani: 2026-12-12T21:32:21.996764+00:00
 
 ## Bugunun 5 Onemli Basligi
 
-### 1. How Hai Robotics doubled its contracted robots in three months
+### 1. The hidden data problem holding back physical AI
 - Kaynak: The Robot Report
 - Kategoriler: Robotik
 - Onem skoru: 18
-- Link: https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/
+- Link: https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/
 - Bu seni neden ilgilendiriyor: Robotik gercek dunyaya indiginde verimlilik, uretim yapisi ve is gucu dengesi degisir. Bu sinyal özellikle robot, robotics ekseninde öne çıkıyor.
 
 Turkce ozet: Bu haber, robotik uygulamalarin laboratuvar asamasindan cikip gercek operasyonlara daha fazla girdigini gosteriyor.
@@ -22,30 +22,27 @@ Turkce ozet: Bu haber, robotik uygulamalarin laboratuvar asamasindan cikip gerce
 
 Turkce ozet: Bu haber, robotik uygulamalarin laboratuvar asamasindan cikip gercek operasyonlara daha fazla girdigini gosteriyor.
 
-### 3. Teradyne Robotics sues China’s Dobot over cobot patents
+### 3. How Hai Robotics doubled its contracted robots in three months
 - Kaynak: The Robot Report
 - Kategoriler: Robotik
 - Onem skoru: 17
+- Link: https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/
+- Bu seni neden ilgilendiriyor: Robotik gercek dunyaya indiginde verimlilik, uretim yapisi ve is gucu dengesi degisir. Bu sinyal özellikle robot, robotics ekseninde öne çıkıyor.
+
+Turkce ozet: Bu haber, robotik uygulamalarin laboratuvar asamasindan cikip gercek operasyonlara daha fazla girdigini gosteriyor.
+
+### 4. Teradyne Robotics sues China’s Dobot over cobot patents
+- Kaynak: The Robot Report
+- Kategoriler: Robotik
+- Onem skoru: 16
 - Link: https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/
 - Bu seni neden ilgilendiriyor: Robotik gercek dunyaya indiginde verimlilik, uretim yapisi ve is gucu dengesi degisir. Bu sinyal özellikle robot, robotics ekseninde öne çıkıyor.
 
 Turkce ozet: Bu haber, robotik uygulamalarin laboratuvar asamasindan cikip gercek operasyonlara daha fazla girdigini gosteriyor.
 
-### 4. ARLOG turns AutoStore ports into 24/7 automated picking stations
-- Kaynak: The Robot Report
-- Kategoriler: Robotik
-- Onem skoru: 16
-- Link: https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/
-- Bu seni neden ilgilendiriyor: Robotik gercek dunyaya indiginde verimlilik, uretim yapisi ve is gucu dengesi degisir. Bu sinyal özellikle robot, warehouse ekseninde öne çıkıyor.
-
-Turkce ozet: Bu haber, insansi robotlarin depo ve lojistik tarafinda gercek saha kullanimina gectigini gosteriyor.
-
 ## Trend Sinyali
 
-- Makro akışı yavaşladı (2 -> 0).
-- Teknoloji akışı yavaşladı (2 -> 0).
-- Robotik ivmesi artıyor (4 -> 6).
-- Finansal Sistem akışı yavaşladı (2 -> 0).
+- Belirgin kategori ivmesi yok; haber akışı dengeli.
 
 ## Topic Router
 
