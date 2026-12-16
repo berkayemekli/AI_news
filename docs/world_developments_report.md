@@ -1,12 +1,17 @@
 # Dunya Gelismeleri Botu
 
-Uretim zamani: 2026-12-16T01:53:42.168087+00:00
+Uretim zamani: 2026-12-16T16:41:06.410837+00:00
 
 ## Bugunun 5 Onemli Basligi
 
-Bu calistirmada anlamli haber secilemedi.
+### 1. Up to $95 per iPhone: what Apple's Siri settlement could pay eligible owners
+- Kaynak: Quartz
+- Kategoriler: Finansal Sistem, Makro, Teknoloji
+- Onem skoru: 20
+- Link: https://qz.com/what-iphone-owners-need-to-do-to-claim-the-siri-settlement-by-dec-21
+- Bu seni neden ilgilendiriyor: Odeme ve finans altyapisindaki degisim yeni kazananlari ve islem akisini yeniden kurar. Bu sinyal özellikle ai, model ekseninde öne çıkıyor.
 
-Muhtemel nedenler: feed erisim hatasi, eski haberler veya anahtar kelime filtresi.
+Turkce ozet: Bu haber, yapay zeka modeli ve altyapi yarisinda yeni urun, yatirim veya platform hamlelerinin surdugunu gosteriyor.
 
 ## Trend Sinyali
 
@@ -14,9 +19,8 @@ Muhtemel nedenler: feed erisim hatasi, eski haberler veya anahtar kelime filtres
 
 ## Topic Router
 
-- Nvidia: Bloomberg Technology (yedek: Stratechery)
-- Jeopolitik: Reuters World (yedek: Foreign Affairs)
-- Markets: Bloomberg (yedek: Financial Times)
+- YZ Modelleri: The Information (yedek: Semafor Tech)
+- Ödemeler / Visa: Payments Dive (yedek: Reuters Business)
 
 ## Feed Notlari
 
