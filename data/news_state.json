@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-15T00:30:31.674782+00:00",
+  "generated_at": "2026-12-16T01:53:42.168087+00:00",
   "headlines": [],
   "political_items": [
     {
-      "source": "Quartz",
-      "title": "After the Huining quake killed at least 62, a look at the region's deadly past",
-      "link": "https://qz.com/deadliest-earthquakes-to-hit-china-northwest",
-      "summary": "Three deadly quakes in China's northwest since 2010, with death tolls, magnitudes and the local conditions that shaped the damage",
+      "source": "BBC World",
+      "title": "G20 exposes rifts between Trump and allies on Russia",
+      "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+      "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
       "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
-      "published_at": "Mon, 14 Dec 2026 22:30:49 GMT"
+      "published_at": "Wed, 16 Dec 2026 01:44:27 GMT"
     },
     {
       "source": "BBC World",
-      "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-      "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
-      "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+      "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
       "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
-      "published_at": "Mon, 14 Dec 2026 19:35:45 GMT"
+      "published_at": "Tue, 15 Dec 2026 21:32:38 GMT"
     },
     {
       "source": "BBC World",
-      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-      "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-      "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+      "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+      "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
       "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
-      "published_at": "Mon, 14 Dec 2026 15:03:43 GMT"
+      "published_at": "Tue, 15 Dec 2026 18:22:58 GMT"
     },
     {
       "source": "BBC World",
-      "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
-      "link": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
-      "summary": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.",
+      "title": "Israel and EU's top diplomats promise to repair strained relations",
+      "link": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+      "summary": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
       "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
-      "published_at": "Mon, 14 Dec 2026 16:23:19 GMT"
+      "published_at": "Tue, 15 Dec 2026 14:46:47 GMT"
     }
   ],
   "market_items": [],
@@ -55,7 +55,7 @@
     }
   },
   "trend_signals": [
-    "Robotik akışı yavaşladı (3 -> 0)."
+    "Belirgin kategori ivmesi yok; haber akışı dengeli."
   ],
   "topic_router": [
     {

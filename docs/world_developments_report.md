@@ -1,6 +1,6 @@
 # Dunya Gelismeleri Botu
 
-Uretim zamani: 2026-12-15T00:30:31.674782+00:00
+Uretim zamani: 2026-12-16T01:53:42.168087+00:00
 
 ## Bugunun 5 Onemli Basligi
 
@@ -10,7 +10,7 @@ Muhtemel nedenler: feed erisim hatasi, eski haberler veya anahtar kelime filtres
 
 ## Trend Sinyali
 
-- Robotik akışı yavaşladı (3 -> 0).
+- Belirgin kategori ivmesi yok; haber akışı dengeli.
 
 ## Topic Router
 
