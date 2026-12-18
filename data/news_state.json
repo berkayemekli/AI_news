@@ -1,122 +1,53 @@
 {
-  "generated_at": "2026-12-17T12:21:27.451337+00:00",
-  "headlines": [
-    {
-      "source": "The Robot Report",
-      "title": "The best of times, the worst of times: robotics investing in 2026",
-      "link": "https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/",
-      "published_at": "Wed, 16 Dec 2026 20:37:46 +0000",
-      "summary": "Robotics investment hits a record $60B in 2026 via mega-rounds, yet scarce exits and weak public markets challenge investors.",
-      "summary_tr": "Bu haber, robotik uygulamalarin laboratuvar asamasindan cikip gercek operasyonlara daha fazla girdigini gosteriyor.",
-      "categories": [
-        "robotics"
-      ],
-      "score": 20,
-      "why_it_matters": "Robotik gercek dunyaya indiginde verimlilik, uretim yapisi ve is gucu dengesi degisir. Bu sinyal özellikle robot, robotics ekseninde öne çıkıyor.",
-      "matched_keywords": [
-        "robot",
-        "robotics"
-      ]
-    },
-    {
-      "source": "BBC World",
-      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-      "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-      "published_at": "Thu, 17 Dec 2026 06:22:05 GMT",
-      "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
-      "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
-      "categories": [
-        "macro"
-      ],
-      "score": 19,
-      "why_it_matters": "Makro rejim degisimi kur, faiz, emtia ve risk istahini birlikte etkiler. Bu sinyal özellikle tariff, trade ekseninde öne çıkıyor.",
-      "matched_keywords": [
-        "tariff",
-        "trade"
-      ]
-    },
-    {
-      "source": "The Robot Report",
-      "title": "Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue",
-      "link": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
-      "published_at": "Wed, 16 Dec 2026 23:35:43 +0000",
-      "summary": "Agility Robotics signed eight new customer facility deployments in 2026, five since its Investor Day in October.",
-      "summary_tr": "Bu haber, robotik uygulamalarin laboratuvar asamasindan cikip gercek operasyonlara daha fazla girdigini gosteriyor.",
-      "categories": [
-        "robotics"
-      ],
-      "score": 18,
-      "why_it_matters": "Robotik gercek dunyaya indiginde verimlilik, uretim yapisi ve is gucu dengesi degisir. Bu sinyal özellikle robot, robotics ekseninde öne çıkıyor.",
-      "matched_keywords": [
-        "robot",
-        "robotics"
-      ]
-    },
-    {
-      "source": "The Robot Report",
-      "title": "Meet the robots helping FedEx deliver packages through the holidays",
-      "link": "https://www.therobotreport.com/meet-the-robots-helping-fedex-deliver-packages-through-the-holidays/",
-      "published_at": "Mon, 14 Dec 2026 21:06:41 +0000",
-      "summary": "Right now, FedEx is using the latest robotics and AI technologies to keep up with the holiday season rush.",
-      "summary_tr": "Bu haber, robotik uygulamalarin laboratuvar asamasindan cikip gercek operasyonlara daha fazla girdigini gosteriyor.",
-      "categories": [
-        "robotics"
-      ],
-      "score": 16,
-      "why_it_matters": "Robotik gercek dunyaya indiginde verimlilik, uretim yapisi ve is gucu dengesi degisir. Bu sinyal özellikle robot, robotics ekseninde öne çıkıyor.",
-      "matched_keywords": [
-        "robot",
-        "robotics"
-      ]
-    }
-  ],
+  "generated_at": "2026-12-18T11:58:09.488312+00:00",
+  "headlines": [],
   "political_items": [
     {
       "source": "BBC World",
-      "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
-      "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-      "summary": "The president blocked the bill at the last minute, but lawmakers look poised to defy him on Thursday.",
+      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+      "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
       "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
-      "published_at": "Thu, 17 Dec 2026 12:13:04 GMT"
+      "published_at": "Fri, 18 Dec 2026 10:44:25 GMT"
     },
     {
       "source": "BBC World",
-      "title": "What's in the new Epstein bill and why is Trump trying to block it?",
-      "link": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
-      "summary": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender.",
+      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "summary": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
       "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
-      "published_at": "Thu, 17 Dec 2026 10:59:20 GMT"
+      "published_at": "Fri, 18 Dec 2026 10:55:10 GMT"
     },
     {
       "source": "BBC World",
-      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-      "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
+      "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
+      "link": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
       "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
-      "published_at": "Thu, 17 Dec 2026 11:20:14 GMT"
+      "published_at": "Fri, 18 Dec 2026 07:05:36 GMT"
     },
     {
       "source": "BBC World",
-      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-      "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-      "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+      "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+      "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+      "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
       "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
-      "published_at": "Thu, 17 Dec 2026 06:22:05 GMT"
+      "published_at": "Thu, 17 Dec 2026 22:13:02 GMT"
     }
   ],
   "market_items": [],
   "trend_snapshot": {
     "macro": {
-      "count": 1,
-      "avg_score": 19.0
+      "count": 0,
+      "avg_score": 0.0
     },
     "technology": {
       "count": 0,
       "avg_score": 0.0
     },
     "robotics": {
-      "count": 3,
-      "avg_score": 18.0
+      "count": 0,
+      "avg_score": 0.0
     },
     "financial_system": {
       "count": 0,
@@ -124,24 +55,24 @@
     }
   },
   "trend_signals": [
-    "Robotik ivmesi artıyor (0 -> 3)."
+    "Robotik akışı yavaşladı (3 -> 0)."
   ],
   "topic_router": [
     {
-      "topic": "robotics",
-      "label": "Robotik",
-      "score": 114,
-      "best_source": "The Robot Report",
-      "best_url": "https://www.therobotreport.com/",
-      "backup_source": "Bloomberg Technology",
-      "backup_url": "https://www.bloomberg.com/series/bloomberg-technology",
-      "reason": "Robotik şirketleri, depo otomasyonu, humanoid gelişmeler ve sanayi kullanımlarını daha odaklı verir.",
-      "mode": "Niş bir alan olduğu için önce uzman yayına git, büyük piyasa etkisi varsa sonra geniş teknoloji kaynağına bak."
+      "topic": "nvidia",
+      "label": "Nvidia",
+      "score": 0,
+      "best_source": "Bloomberg Technology",
+      "best_url": "https://www.bloomberg.com/series/bloomberg-technology",
+      "backup_source": "Stratechery",
+      "backup_url": "https://stratechery.com/about/",
+      "reason": "Nvidia, AI capex, çipler ve veri merkezi yarışı gibi konularda en hızlı ve en piyasa duyarlı akışlardan biri.",
+      "mode": "Önce hızlı haber akışını oku, sonra stratejik anlamlandırma için ikinci kaynağa geç."
     },
     {
       "topic": "geopolitics",
       "label": "Jeopolitik",
-      "score": 77,
+      "score": 0,
       "best_source": "Reuters World",
       "best_url": "https://www.reuters.com/world/",
       "backup_source": "Foreign Affairs",
@@ -152,42 +83,31 @@
     {
       "topic": "markets",
       "label": "Markets",
-      "score": 41,
+      "score": 0,
       "best_source": "Bloomberg",
       "best_url": "https://www.bloomberg.com/",
       "backup_source": "Financial Times",
       "backup_url": "https://www.ft.com/markets",
       "reason": "Piyasa fiyatlaması, faiz, tahvil, dolar ve risk iştahı gibi konularda hızlı ve profesyonel akış sunar.",
       "mode": "İlk reaksiyonu Bloomberg'de gör, daha sakin ve analitik bağlamı FT ile tamamla."
-    },
-    {
-      "topic": "payments",
-      "label": "Ödemeler / Visa",
-      "score": 20,
-      "best_source": "Payments Dive",
-      "best_url": "https://www.paymentsdive.com/",
-      "backup_source": "Reuters Business",
-      "backup_url": "https://www.reuters.com/business/",
-      "reason": "Visa, Mastercard, fintek altyapısı, API ekonomisi ve ödeme ağları tarafında daha odaklı akış verir.",
-      "mode": "Spesifik ödeme trendini odaklı yayında gör, daha sonra makro yansımayı business akışta kontrol et."
     }
   ],
   "today_stack": [
     {
-      "topic": "robotics",
-      "label": "Robotik",
-      "score": 114,
-      "best_source": "The Robot Report",
-      "best_url": "https://www.therobotreport.com/",
-      "backup_source": "Bloomberg Technology",
-      "backup_url": "https://www.bloomberg.com/series/bloomberg-technology",
-      "reason": "Robotik şirketleri, depo otomasyonu, humanoid gelişmeler ve sanayi kullanımlarını daha odaklı verir.",
-      "mode": "Niş bir alan olduğu için önce uzman yayına git, büyük piyasa etkisi varsa sonra geniş teknoloji kaynağına bak."
+      "topic": "nvidia",
+      "label": "Nvidia",
+      "score": 0,
+      "best_source": "Bloomberg Technology",
+      "best_url": "https://www.bloomberg.com/series/bloomberg-technology",
+      "backup_source": "Stratechery",
+      "backup_url": "https://stratechery.com/about/",
+      "reason": "Nvidia, AI capex, çipler ve veri merkezi yarışı gibi konularda en hızlı ve en piyasa duyarlı akışlardan biri.",
+      "mode": "Önce hızlı haber akışını oku, sonra stratejik anlamlandırma için ikinci kaynağa geç."
     },
     {
       "topic": "geopolitics",
       "label": "Jeopolitik",
-      "score": 77,
+      "score": 0,
       "best_source": "Reuters World",
       "best_url": "https://www.reuters.com/world/",
       "backup_source": "Foreign Affairs",
@@ -198,7 +118,7 @@
     {
       "topic": "markets",
       "label": "Markets",
-      "score": 41,
+      "score": 0,
       "best_source": "Bloomberg",
       "best_url": "https://www.bloomberg.com/",
       "backup_source": "Financial Times",
@@ -211,7 +131,8 @@
     "Reuters World: <urlopen error [Errno -2] Name or service not known>",
     "Reuters Business: <urlopen error [Errno -2] Name or service not known>",
     "Reuters Technology: <urlopen error [Errno -2] Name or service not known>",
-    "AP World: HTTP Error 403: Forbidden"
+    "AP World: HTTP Error 403: Forbidden",
+    "The Robot Report: HTTP Error 403: Forbidden"
   ],
   "coverage_notes": {
     "objective": "Gerçekten önemli olanları seçmek ve günlük stratejik farkındalık yaratmak.",
