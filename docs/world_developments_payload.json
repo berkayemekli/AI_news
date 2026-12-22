@@ -1,112 +1,140 @@
 {
-  "generated_at": "2026-12-21T14:13:05.515473+00:00",
+  "generated_at": "2026-12-22T13:29:06.333363+00:00",
   "headlines": [
     {
       "source": "Quartz",
-      "title": "China warns of 'silicon curtain' as U.S. Senate passes AI chip export curbs",
-      "link": "https://qz.com/china-silicon-curtain-senate-ai-chip-export-curbs-122126",
-      "published_at": "Mon, 21 Dec 2026 14:00:46 GMT",
-      "summary": "Beijing says it will take measures to protect its interests as the Senate-passed bill, S. 6088, heads to the House",
-      "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
-      "categories": [
-        "financial_system",
-        "macro",
-        "technology"
-      ],
-      "score": 20,
-      "why_it_matters": "Makro rejim degisimi kur, faiz, emtia ve risk istahini birlikte etkiler. Bu sinyal özellikle ai, china ekseninde öne çıkıyor.",
-      "matched_keywords": [
-        "ai",
-        "china",
-        "chip",
-        "u.s."
-      ]
-    },
-    {
-      "source": "Quartz",
-      "title": "House to vote today to tighten AI chip export controls after Nvidia scandal",
-      "link": "https://qz.com/house-vote-ai-chip-export-controls-nvidia-scandal-122126",
-      "published_at": "Mon, 21 Dec 2026 13:30:38 GMT",
-      "summary": "Five bills would restrict chip and equipment sales and raise penalties; the Senate passed an export controls package on Sunday",
+      "title": "Intel wins China AI chip commitments from ByteDance, Alibaba, and Tencent",
+      "link": "https://qz.com/intel-china-ai-chip-commitments-bytedance-alibaba-tencent-122226",
+      "published_at": "Tue, 22 Dec 2026 13:10:22 GMT",
+      "summary": "Customers have committed to buy more than 2 million Crescent Island chips, but no firm orders are in as Nvidia suspends China sales",
       "summary_tr": "Bu haber, Nvidia ve yapay zeka cipleri tarafinda altyapi yarisinin hiz kesmeden devam ettigini gosteriyor.",
       "categories": [
         "financial_system",
         "macro",
         "technology"
       ],
-      "score": 19,
-      "why_it_matters": "YZ altyapi yarisi sermaye akislarini, cip talebini ve platform kazananlarini belirler. Bu sinyal özellikle ai, chip ekseninde öne çıkıyor.",
+      "score": 23,
+      "why_it_matters": "YZ altyapi yarisi sermaye akislarini, cip talebini ve platform kazananlarini belirler. Bu sinyal özellikle ai, china ekseninde öne çıkıyor.",
       "matched_keywords": [
         "ai",
+        "china",
         "chip",
         "nvidia"
+      ]
+    },
+    {
+      "source": "Quartz",
+      "title": "Visa data show U.S. holiday spending rose 5%, with online growing faster than in-store",
+      "link": "https://qz.com/visa-us-holiday-spending-5-percent-online-sales-122226",
+      "published_at": "Tue, 22 Dec 2026 13:00:22 GMT",
+      "summary": "Spending growth accelerated from 2.5% a year earlier, though stores still took 71.1% of U.S. holiday retail spending",
+      "summary_tr": "Bu haber, odeme aglari ve stablecoin tarafinda rekabetin sertlestigini ve finans altyapisinda yeni guc dengeleri olustugunu gosteriyor.",
+      "categories": [
+        "financial_system",
+        "macro",
+        "technology"
+      ],
+      "score": 18,
+      "why_it_matters": "Odeme ve finans altyapisindaki degisim yeni kazananlari ve islem akisini yeniden kurar. Bu sinyal özellikle ai, u.s. ekseninde öne çıkıyor.",
+      "matched_keywords": [
+        "ai",
+        "u.s.",
+        "visa"
+      ]
+    },
+    {
+      "source": "Quartz",
+      "title": "AI startups face negative gross margins as OpenAI and Anthropic costs mount",
+      "link": "https://qz.com/ai-startups-negative-gross-margins-openai-anthropic-costs-122226",
+      "published_at": "Tue, 22 Dec 2026 12:50:27 GMT",
+      "summary": "Rogo's margin was negative 167% at the end of the third quarter, while Sierra, Harvey and Perplexity have since moved to positive margins",
+      "summary_tr": "Bu haber, yapay zeka modeli ve altyapi yarisinda yeni urun, yatirim veya platform hamlelerinin surdugunu gosteriyor.",
+      "categories": [
+        "financial_system",
+        "macro",
+        "technology"
+      ],
+      "score": 17,
+      "why_it_matters": "YZ altyapi yarisi sermaye akislarini, cip talebini ve platform kazananlarini belirler. Bu sinyal özellikle ai, anthropic ekseninde öne çıkıyor.",
+      "matched_keywords": [
+        "ai",
+        "anthropic",
+        "openai"
       ]
     }
   ],
   "political_items": [
     {
       "source": "Quartz",
-      "title": "Senate confirms a new CFPB director and nominees for SEC and CFTC seats",
-      "link": "https://qz.com/senate-confirms-cfpb-director-sec-cftc-nominees-122126",
-      "summary": "The 50-47 vote on Brian Johnson came before Democrats take control of Congress in January, and he could decide whether to pursue CFPB staff cuts",
+      "title": "Chinese automakers double down in Europe as E.U. hybrid cap takes effect",
+      "link": "https://qz.com/chinese-automakers-europe-market-share-hybrid-cap-122226",
+      "summary": "Chinese brands held 15.2% of the European car market in November, up from 9.4%, as Renault, Volkswagen and Stellantis lost share",
       "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
-      "published_at": "Mon, 21 Dec 2026 14:04:19 GMT"
+      "published_at": "Tue, 22 Dec 2026 13:20:24 GMT"
     },
     {
       "source": "Quartz",
-      "title": "China warns of 'silicon curtain' as U.S. Senate passes AI chip export curbs",
-      "link": "https://qz.com/china-silicon-curtain-senate-ai-chip-export-curbs-122126",
-      "summary": "Beijing says it will take measures to protect its interests as the Senate-passed bill, S. 6088, heads to the House",
+      "title": "Intel wins China AI chip commitments from ByteDance, Alibaba, and Tencent",
+      "link": "https://qz.com/intel-china-ai-chip-commitments-bytedance-alibaba-tencent-122226",
+      "summary": "Customers have committed to buy more than 2 million Crescent Island chips, but no firm orders are in as Nvidia suspends China sales",
       "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
-      "published_at": "Mon, 21 Dec 2026 14:00:46 GMT"
+      "published_at": "Tue, 22 Dec 2026 13:10:22 GMT"
     },
     {
       "source": "Quartz",
-      "title": "U.S.-Canada talks stall with 50% auto tariff deadline two weeks away",
-      "link": "https://qz.com/us-canada-auto-tariff-talks-stall-deadline-122126",
-      "summary": "U.S. ambassador says the Jan. 1 date could slip if talks progress, while Canada's prime minister rules out a bad deal",
+      "title": "Judge dismisses PS5 buyers' lawsuit over Sony's tariff refund of about $500 million",
+      "link": "https://qz.com/sony-ps5-tariff-refund-lawsuit-dismissed-122226",
+      "summary": "U.S. District Judge Charles Breyer gave the plaintiffs 45 days to amend their complaint over PlayStation 5 price increases",
       "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
-      "published_at": "Mon, 21 Dec 2026 14:00:34 GMT"
+      "published_at": "Tue, 22 Dec 2026 13:00:32 GMT"
     },
     {
-      "source": "BBC World",
-      "title": "China threatens 'measures' against US laws to restrict AI chip exports",
-      "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "source": "Quartz",
+      "title": "Iron ore trader admits to fake invoices but denies fraud, blames Glencore",
+      "link": "https://qz.com/radiant-world-nahar-fake-invoices-fraud-glencore-122226",
+      "summary": "Radiant World's Pinkesh Nahar says Glencore told the group what to do, a claim Glencore denies and a London judge has questioned",
       "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
-      "published_at": "Mon, 21 Dec 2026 13:12:53 GMT"
+      "published_at": "Tue, 22 Dec 2026 13:00:26 GMT"
     }
   ],
   "market_items": [],
   "trend_snapshot": {
     "macro": {
-      "count": 2,
-      "avg_score": 19.5
+      "count": 3,
+      "avg_score": 19.3
     },
     "technology": {
-      "count": 2,
-      "avg_score": 19.5
+      "count": 3,
+      "avg_score": 19.3
     },
     "robotics": {
       "count": 0,
       "avg_score": 0.0
     },
     "financial_system": {
-      "count": 2,
-      "avg_score": 19.5
+      "count": 3,
+      "avg_score": 19.3
     }
   },
   "trend_signals": [
-    "Makro ivmesi artıyor (0 -> 2).",
-    "Teknoloji ivmesi artıyor (0 -> 2).",
-    "Robotik akışı yavaşladı (2 -> 0).",
-    "Finansal Sistem ivmesi artıyor (0 -> 2)."
+    "Belirgin kategori ivmesi yok; haber akışı dengeli."
   ],
   "topic_router": [
     {
+      "topic": "ai_models",
+      "label": "YZ Modelleri",
+      "score": 97,
+      "best_source": "The Information",
+      "best_url": "https://www.theinformation.com/about/",
+      "backup_source": "Semafor Tech",
+      "backup_url": "https://www.semafor.com/vertical/tech",
+      "reason": "Model savaşı, şirket içi hamleler, ürün stratejisi ve yatırım akışlarını erken okumak için çok güçlü.",
+      "mode": "İlk önce oyuncular ne yapıyor diye bak, sonra piyasa etkisini ikinci kaynakta teyit et."
+    },
+    {
       "topic": "nvidia",
       "label": "Nvidia",
-      "score": 61,
+      "score": 72,
       "best_source": "Bloomberg Technology",
       "best_url": "https://www.bloomberg.com/series/bloomberg-technology",
       "backup_source": "Stratechery",
@@ -117,7 +145,7 @@
     {
       "topic": "geopolitics",
       "label": "Jeopolitik",
-      "score": 42,
+      "score": 24,
       "best_source": "Reuters World",
       "best_url": "https://www.reuters.com/world/",
       "backup_source": "Foreign Affairs",
@@ -126,22 +154,33 @@
       "mode": "Önce olay akışını Reuters'tan al, daha sonra yapısal anlamlandırma için derin kaynağa geç."
     },
     {
-      "topic": "ai_models",
-      "label": "YZ Modelleri",
-      "score": 41,
-      "best_source": "The Information",
-      "best_url": "https://www.theinformation.com/about/",
-      "backup_source": "Semafor Tech",
-      "backup_url": "https://www.semafor.com/vertical/tech",
-      "reason": "Model savaşı, şirket içi hamleler, ürün stratejisi ve yatırım akışlarını erken okumak için çok güçlü.",
-      "mode": "İlk önce oyuncular ne yapıyor diye bak, sonra piyasa etkisini ikinci kaynakta teyit et."
+      "topic": "payments",
+      "label": "Ödemeler / Visa",
+      "score": 19,
+      "best_source": "Payments Dive",
+      "best_url": "https://www.paymentsdive.com/",
+      "backup_source": "Reuters Business",
+      "backup_url": "https://www.reuters.com/business/",
+      "reason": "Visa, Mastercard, fintek altyapısı, API ekonomisi ve ödeme ağları tarafında daha odaklı akış verir.",
+      "mode": "Spesifik ödeme trendini odaklı yayında gör, daha sonra makro yansımayı business akışta kontrol et."
     }
   ],
   "today_stack": [
     {
+      "topic": "ai_models",
+      "label": "YZ Modelleri",
+      "score": 97,
+      "best_source": "The Information",
+      "best_url": "https://www.theinformation.com/about/",
+      "backup_source": "Semafor Tech",
+      "backup_url": "https://www.semafor.com/vertical/tech",
+      "reason": "Model savaşı, şirket içi hamleler, ürün stratejisi ve yatırım akışlarını erken okumak için çok güçlü.",
+      "mode": "İlk önce oyuncular ne yapıyor diye bak, sonra piyasa etkisini ikinci kaynakta teyit et."
+    },
+    {
       "topic": "nvidia",
       "label": "Nvidia",
-      "score": 61,
+      "score": 72,
       "best_source": "Bloomberg Technology",
       "best_url": "https://www.bloomberg.com/series/bloomberg-technology",
       "backup_source": "Stratechery",
@@ -152,31 +191,21 @@
     {
       "topic": "geopolitics",
       "label": "Jeopolitik",
-      "score": 42,
+      "score": 24,
       "best_source": "Reuters World",
       "best_url": "https://www.reuters.com/world/",
       "backup_source": "Foreign Affairs",
       "backup_url": "https://www.foreignaffairs.com/",
       "reason": "Jeopolitik olaylar, devlet kararları, savunma ve ticaret gerilimlerinde temiz ve hızlı temel akış sunar.",
       "mode": "Önce olay akışını Reuters'tan al, daha sonra yapısal anlamlandırma için derin kaynağa geç."
-    },
-    {
-      "topic": "ai_models",
-      "label": "YZ Modelleri",
-      "score": 41,
-      "best_source": "The Information",
-      "best_url": "https://www.theinformation.com/about/",
-      "backup_source": "Semafor Tech",
-      "backup_url": "https://www.semafor.com/vertical/tech",
-      "reason": "Model savaşı, şirket içi hamleler, ürün stratejisi ve yatırım akışlarını erken okumak için çok güçlü.",
-      "mode": "İlk önce oyuncular ne yapıyor diye bak, sonra piyasa etkisini ikinci kaynakta teyit et."
     }
   ],
   "errors": [
     "Reuters World: <urlopen error [Errno -2] Name or service not known>",
     "Reuters Business: <urlopen error [Errno -2] Name or service not known>",
     "Reuters Technology: <urlopen error [Errno -2] Name or service not known>",
-    "AP World: HTTP Error 403: Forbidden"
+    "AP World: HTTP Error 403: Forbidden",
+    "The Robot Report: HTTP Error 403: Forbidden"
   ],
   "coverage_notes": {
     "objective": "Gerçekten önemli olanları seçmek ve günlük stratejik farkındalık yaratmak.",
