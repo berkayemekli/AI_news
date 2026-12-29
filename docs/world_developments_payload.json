@@ -1,146 +1,130 @@
 {
-  "generated_at": "2026-12-28T15:33:54.143143+00:00",
+  "generated_at": "2026-12-29T14:32:14.236403+00:00",
   "headlines": [
     {
-      "source": "Quartz",
-      "title": "Dow futures fall 218 points after Trump says the U.S. launched a strike on Cuba",
-      "link": "https://qz.com/stock-futures-slip-trump-us-strike-cuba-drone-program-122826",
-      "published_at": "Mon, 28 Dec 2026 15:00:21 GMT",
-      "summary": "S&P 500 futures slipped 0.6% and Nasdaq-100 futures eased 1.1% as Nvidia and other chip stocks declined on Monday",
-      "summary_tr": "Bu haber, Nvidia ve yapay zeka cipleri tarafinda altyapi yarisinin hiz kesmeden devam ettigini gosteriyor.",
+      "source": "The Robot Report",
+      "title": "10 most popular robotics stories of 2026",
+      "link": "https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026/",
+      "published_at": "Mon, 28 Dec 2026 20:03:10 +0000",
+      "summary": "From major acquisitions to advances in humanoids, here are the 10 most-read stories on The Robot Report in 2026.",
+      "summary_tr": "Bu haber, insansi robotlarin depo ve lojistik tarafinda gercek saha kullanimina gectigini gosteriyor.",
       "categories": [
-        "financial_system",
-        "macro",
-        "technology"
+        "robotics"
       ],
-      "score": 21,
-      "why_it_matters": "YZ altyapi yarisi sermaye akislarini, cip talebini ve platform kazananlarini belirler. Bu sinyal özellikle chip, nvidia ekseninde öne çıkıyor.",
+      "score": 24,
+      "why_it_matters": "Robotik gercek dunyaya indiginde verimlilik, uretim yapisi ve is gucu dengesi degisir. Bu sinyal özellikle humanoid, robot ekseninde öne çıkıyor.",
       "matched_keywords": [
-        "chip",
-        "nvidia",
-        "u.s."
+        "humanoid",
+        "robot",
+        "robotics"
       ]
     },
     {
-      "source": "Quartz",
-      "title": "Stocks slip as Trump won't block China chip curbs and the U.S. strikes Cuba",
-      "link": "https://qz.com/stocks-slip-trump-china-chip-curbs-cuba-strike-122826",
-      "published_at": "Mon, 28 Dec 2026 15:20:22 GMT",
-      "summary": "The S&P 500 fell 0.6% and the Philadelphia Semiconductor Index dropped 1.3% in early Monday trading",
-      "summary_tr": "Bu haber, Nvidia ve yapay zeka cipleri tarafinda altyapi yarisinin hiz kesmeden devam ettigini gosteriyor.",
+      "source": "The Robot Report",
+      "title": "Robotics Summit 2027 call for speakers ends Dec. 30",
+      "link": "https://www.therobotreport.com/robotics-summit-2027-opens-call-for-speakers/",
+      "published_at": "Mon, 28 Dec 2026 17:04:21 +0000",
+      "summary": "The Robotics Summit & Expo returns to Boston June 2-3, 2027 with deepened coverage, an expanded expo floor, and more.",
+      "summary_tr": "Bu haber, robotik uygulamalarin laboratuvar asamasindan cikip gercek operasyonlara daha fazla girdigini gosteriyor.",
       "categories": [
-        "financial_system",
-        "macro",
-        "technology"
+        "robotics"
       ],
-      "score": 20,
-      "why_it_matters": "Makro rejim degisimi kur, faiz, emtia ve risk istahini birlikte etkiler. Bu sinyal özellikle china, chip ekseninde öne çıkıyor.",
+      "score": 18,
+      "why_it_matters": "Robotik gercek dunyaya indiginde verimlilik, uretim yapisi ve is gucu dengesi degisir. Bu sinyal özellikle robot, robotics ekseninde öne çıkıyor.",
       "matched_keywords": [
-        "china",
-        "chip",
-        "semiconductor",
-        "u.s."
+        "robot",
+        "robotics"
       ]
     }
   ],
   "political_items": [
     {
       "source": "Quartz",
-      "title": "Stocks slip as Trump won't block China chip curbs and the U.S. strikes Cuba",
-      "link": "https://qz.com/stocks-slip-trump-china-chip-curbs-cuba-strike-122826",
-      "summary": "The S&P 500 fell 0.6% and the Philadelphia Semiconductor Index dropped 1.3% in early Monday trading",
+      "title": "Cheap commercial drones at war, from Mosul in 2017 to Ukraine and Mexican cartels",
+      "link": "https://qz.com/cheap-commercial-drones-at-war",
+      "summary": "Cheap commercial drones in conflict, from ISIS at Mosul to a Caracas parade, Mexican cartels, and the war in Ukraine",
       "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
-      "published_at": "Mon, 28 Dec 2026 15:20:22 GMT"
+      "published_at": "Tue, 29 Dec 2026 13:51:00 GMT"
     },
     {
       "source": "Quartz",
-      "title": "Dollar hits a five-month high against the yen after the U.S. strikes Cuba",
-      "link": "https://qz.com/dollar-five-month-high-yen-us-strike-cuba-122826",
-      "summary": "The DXY dollar index rose 0.3% to 106.400 as investors sought safe assets after President Donald Trump announced the attack",
+      "title": "Russian oil sells at a record discount, with some cargoes below $50 a barrel",
+      "link": "https://qz.com/russian-oil-record-discount-urals-below-50-barrel-122926",
+      "summary": "Urals crude from the Black Sea traded at $48.27 a barrel as Middle East shipments recovered and India cut its Russian imports",
       "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
-      "published_at": "Mon, 28 Dec 2026 15:20:22 GMT"
+      "published_at": "Tue, 29 Dec 2026 13:00:22 GMT"
     },
     {
-      "source": "Quartz",
-      "title": "Dow futures fall 218 points after Trump says the U.S. launched a strike on Cuba",
-      "link": "https://qz.com/stock-futures-slip-trump-us-strike-cuba-drone-program-122826",
-      "summary": "S&P 500 futures slipped 0.6% and Nasdaq-100 futures eased 1.1% as Nvidia and other chip stocks declined on Monday",
+      "source": "BBC World",
+      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+      "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
       "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
-      "published_at": "Mon, 28 Dec 2026 15:00:21 GMT"
+      "published_at": "Tue, 29 Dec 2026 01:41:10 GMT"
     },
     {
-      "source": "Quartz",
-      "title": "Oil falls as U.S. seeks Iran talks, and the Strait of Hormuz is still at stake",
-      "link": "https://qz.com/things-to-know-about-the-strait-of-hormuz",
-      "summary": "The strait's pre-war oil traffic, Iran's fees and attacks, U.S. escorts, bypass pipelines, and the LNG losses that crude flows alone do not show",
+      "source": "BBC World",
+      "title": "Putin admits Russian cruise missile entered Finnish airspace",
+      "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+      "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
       "summary_tr": "Bu haber, makro ve jeopolitik tarafta piyasalari etkileyebilecek yeni bir kirilmaya isaret ediyor.",
-      "published_at": "Mon, 28 Dec 2026 14:41:35 GMT"
+      "published_at": "Mon, 28 Dec 2026 20:03:17 GMT"
     }
   ],
   "market_items": [],
   "trend_snapshot": {
     "macro": {
-      "count": 2,
-      "avg_score": 20.5
-    },
-    "technology": {
-      "count": 2,
-      "avg_score": 20.5
-    },
-    "robotics": {
       "count": 0,
       "avg_score": 0.0
     },
-    "financial_system": {
+    "technology": {
+      "count": 0,
+      "avg_score": 0.0
+    },
+    "robotics": {
       "count": 2,
-      "avg_score": 20.5
+      "avg_score": 21.0
+    },
+    "financial_system": {
+      "count": 0,
+      "avg_score": 0.0
     }
   },
   "trend_signals": [
-    "Makro ivmesi artıyor (0 -> 2).",
-    "Teknoloji ivmesi artıyor (0 -> 2).",
-    "Finansal Sistem ivmesi artıyor (0 -> 2)."
+    "Makro akışı yavaşladı (2 -> 0).",
+    "Teknoloji akışı yavaşladı (2 -> 0).",
+    "Robotik ivmesi artıyor (0 -> 2).",
+    "Finansal Sistem akışı yavaşladı (2 -> 0)."
   ],
   "topic_router": [
     {
-      "topic": "nvidia",
-      "label": "Nvidia",
-      "score": 86,
-      "best_source": "Bloomberg Technology",
-      "best_url": "https://www.bloomberg.com/series/bloomberg-technology",
-      "backup_source": "Stratechery",
-      "backup_url": "https://stratechery.com/about/",
-      "reason": "Nvidia, AI capex, çipler ve veri merkezi yarışı gibi konularda en hızlı ve en piyasa duyarlı akışlardan biri.",
-      "mode": "Önce hızlı haber akışını oku, sonra stratejik anlamlandırma için ikinci kaynağa geç."
-    },
-    {
-      "topic": "markets",
-      "label": "Markets",
-      "score": 43,
-      "best_source": "Bloomberg",
-      "best_url": "https://www.bloomberg.com/",
-      "backup_source": "Financial Times",
-      "backup_url": "https://www.ft.com/markets",
-      "reason": "Piyasa fiyatlaması, faiz, tahvil, dolar ve risk iştahı gibi konularda hızlı ve profesyonel akış sunar.",
-      "mode": "İlk reaksiyonu Bloomberg'de gör, daha sakin ve analitik bağlamı FT ile tamamla."
-    },
-    {
-      "topic": "geopolitics",
-      "label": "Jeopolitik",
-      "score": 21,
-      "best_source": "Reuters World",
-      "best_url": "https://www.reuters.com/world/",
-      "backup_source": "Foreign Affairs",
-      "backup_url": "https://www.foreignaffairs.com/",
-      "reason": "Jeopolitik olaylar, devlet kararları, savunma ve ticaret gerilimlerinde temiz ve hızlı temel akış sunar.",
-      "mode": "Önce olay akışını Reuters'tan al, daha sonra yapısal anlamlandırma için derin kaynağa geç."
+      "topic": "robotics",
+      "label": "Robotik",
+      "score": 113,
+      "best_source": "The Robot Report",
+      "best_url": "https://www.therobotreport.com/",
+      "backup_source": "Bloomberg Technology",
+      "backup_url": "https://www.bloomberg.com/series/bloomberg-technology",
+      "reason": "Robotik şirketleri, depo otomasyonu, humanoid gelişmeler ve sanayi kullanımlarını daha odaklı verir.",
+      "mode": "Niş bir alan olduğu için önce uzman yayına git, büyük piyasa etkisi varsa sonra geniş teknoloji kaynağına bak."
     }
   ],
   "today_stack": [
     {
+      "topic": "robotics",
+      "label": "Robotik",
+      "score": 113,
+      "best_source": "The Robot Report",
+      "best_url": "https://www.therobotreport.com/",
+      "backup_source": "Bloomberg Technology",
+      "backup_url": "https://www.bloomberg.com/series/bloomberg-technology",
+      "reason": "Robotik şirketleri, depo otomasyonu, humanoid gelişmeler ve sanayi kullanımlarını daha odaklı verir.",
+      "mode": "Niş bir alan olduğu için önce uzman yayına git, büyük piyasa etkisi varsa sonra geniş teknoloji kaynağına bak."
+    },
+    {
       "topic": "nvidia",
       "label": "Nvidia",
-      "score": 86,
+      "score": 0,
       "best_source": "Bloomberg Technology",
       "best_url": "https://www.bloomberg.com/series/bloomberg-technology",
       "backup_source": "Stratechery",
@@ -149,20 +133,9 @@
       "mode": "Önce hızlı haber akışını oku, sonra stratejik anlamlandırma için ikinci kaynağa geç."
     },
     {
-      "topic": "markets",
-      "label": "Markets",
-      "score": 43,
-      "best_source": "Bloomberg",
-      "best_url": "https://www.bloomberg.com/",
-      "backup_source": "Financial Times",
-      "backup_url": "https://www.ft.com/markets",
-      "reason": "Piyasa fiyatlaması, faiz, tahvil, dolar ve risk iştahı gibi konularda hızlı ve profesyonel akış sunar.",
-      "mode": "İlk reaksiyonu Bloomberg'de gör, daha sakin ve analitik bağlamı FT ile tamamla."
-    },
-    {
       "topic": "geopolitics",
       "label": "Jeopolitik",
-      "score": 21,
+      "score": 0,
       "best_source": "Reuters World",
       "best_url": "https://www.reuters.com/world/",
       "backup_source": "Foreign Affairs",
@@ -175,8 +148,7 @@
     "Reuters World: <urlopen error [Errno -2] Name or service not known>",
     "Reuters Business: <urlopen error [Errno -2] Name or service not known>",
     "Reuters Technology: <urlopen error [Errno -2] Name or service not known>",
-    "AP World: HTTP Error 403: Forbidden",
-    "The Robot Report: HTTP Error 403: Forbidden"
+    "AP World: HTTP Error 403: Forbidden"
   ],
   "coverage_notes": {
     "objective": "Gerçekten önemli olanları seçmek ve günlük stratejik farkındalık yaratmak.",
